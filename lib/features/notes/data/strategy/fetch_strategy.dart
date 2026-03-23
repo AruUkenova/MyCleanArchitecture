@@ -1,0 +1,4 @@
+enum FetchStrategy {
+  cacheFirst,
+  remoteFirst,
+}
